@@ -2,7 +2,7 @@
 # Copyright (c) 2020 Rockchip Electronics Co., Ltd
 #
 
-CURRENT_SDK_VERSION := rk356x_ANDROID13.0_MID_V1.0
+CURRENT_SDK_VERSION := rk356x_ANDROID14.0_MID_V1.0
 
 TARGET_ARCH := arm64
 TARGET_ARCH_VARIANT := armv8-a
@@ -21,6 +21,8 @@ PRODUCT_UBOOT_CONFIG ?= rk3568
 PRODUCT_KERNEL_ARCH ?= arm64
 PRODUCT_KERNEL_DTS ?= rk3568-evb1-ddr4-v10
 PRODUCT_KERNEL_CONFIG += rk356x.config
+
+BOARD_BUILD_GKI := false
 
 # BOARD_AVB_ENABLE := true
 # used for fstab_generator, sdmmc controller address
@@ -88,7 +90,7 @@ BUILD_WITH_GOOGLE_FRP := true
 BUILD_WITH_GOOGLE_GMS_EXPRESS := false
 
 # rknn
-BOARD_RKNN_SUPPORT := true
+BOARD_RKNN_SUPPORT := false
 
 # Add widevine L3 support
 BOARD_WIDEVINE_OEMCRYPTO_LEVEL := 3
@@ -116,7 +118,7 @@ BOARD_SHOW_HDMI_SETTING ?= true
 # for dynamaic afbc target 
 BOARD_HS_DYNAMIC_AFBC_TARGET := false
 
-PRODUCT_HAVE_OPTEE := true
+PRODUCT_HAVE_OPTEE := false
 
 #trust is merging into uboot
 BOARD_ROCKCHIP_TRUST_MERGE_TO_UBOOT := true
