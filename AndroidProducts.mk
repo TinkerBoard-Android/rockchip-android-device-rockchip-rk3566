@@ -18,7 +18,8 @@ PRODUCT_MAKEFILES := \
         $(LOCAL_DIR)/rk3566_tgo/rk3566_tgo.mk \
         $(LOCAL_DIR)/rk3566_t/rk3566_t.mk \
         $(LOCAL_DIR)/rk3566_u/rk3566_u.mk \
-        $(LOCAL_DIR)/rk3568_t/rk3568_t.mk
+        $(LOCAL_DIR)/rk3568_t/rk3568_t.mk \
+        $(LOCAL_DIR)/rk3568_u/rk3568_u.mk
 
 COMMON_LUNCH_CHOICES := \
     rk3566_tgo-userdebug \
@@ -28,6 +29,9 @@ COMMON_LUNCH_CHOICES := \
     rk3566_u-userdebug \
     rk3566_u-user \
     rk3568_t-userdebug \
-    rk3568_t-user
+    rk3568_t-user \
+    rk3568_u-userdebug \
+    rk3568_u-user
+
 
 
