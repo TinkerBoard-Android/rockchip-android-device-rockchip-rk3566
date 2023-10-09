@@ -13,21 +13,12 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 #
-include device/rockchip/rk356x/BoardConfig.mk
 BUILD_WITH_GO_OPT := false
-
-# AB image definition
-BOARD_USES_AB_IMAGE := false
-BOARD_ROCKCHIP_VIRTUAL_AB_ENABLE := false
-
-ifeq ($(strip $(BOARD_USES_AB_IMAGE)), true)
-    include device/rockchip/common/BoardConfig_AB.mk
-    TARGET_RECOVERY_FSTAB := device/rockchip/rk356x/rk3568_t/recovery.fstab_AB
-endif
-
-PRODUCT_UBOOT_CONFIG := rk3568
+BOARD_BUILD_GKI := false
+PRODUCT_UBOOT_CONFIG := rk3568_defconfig
 PRODUCT_KERNEL_DTS := rk3568-evb1-ddr4-v10
 BOARD_GSENSOR_MXC6655XA_SUPPORT := true
 BOARD_CAMERA_SUPPORT_EXT := true
 BOARD_HS_ETHERNET := true
 PRODUCT_BOOT_DEVICE := fe310000.mmc,fe330000.nandc
+include device/rockchip/rk356x/BoardConfig.mk
