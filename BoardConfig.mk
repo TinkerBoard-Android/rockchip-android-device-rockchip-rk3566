@@ -22,6 +22,9 @@ PRODUCT_KERNEL_ARCH ?= arm64
 PRODUCT_KERNEL_DTS ?= rk3568-evb1-ddr4-v10
 PRODUCT_KERNEL_CONFIG += rk356x.config
 
+# Use otg
+ROCKCHIP_USB_OTG := true
+
 BOARD_BUILD_GKI := false
 
 # BOARD_AVB_ENABLE := true
