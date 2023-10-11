@@ -42,7 +42,7 @@ endif
 
 # BOARD_AVB_ENABLE := true
 # used for fstab_generator, sdmmc controller address
-PRODUCT_BOOT_DEVICE ?= fe310000.sdhci,fe330000.nandc
+PRODUCT_BOOT_DEVICE := fe310000.sdhci,fe330000.nandc
 
 SF_PRIMARY_DISPLAY_ORIENTATION := 0
 

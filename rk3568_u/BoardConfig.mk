@@ -20,5 +20,4 @@ PRODUCT_KERNEL_DTS := rk3568-evb1-ddr4-v10
 BOARD_GSENSOR_MXC6655XA_SUPPORT := true
 BOARD_CAMERA_SUPPORT_EXT := true
 BOARD_HS_ETHERNET := true
-PRODUCT_BOOT_DEVICE := fe310000.mmc,fe330000.nandc
 include device/rockchip/rk356x/BoardConfig.mk
