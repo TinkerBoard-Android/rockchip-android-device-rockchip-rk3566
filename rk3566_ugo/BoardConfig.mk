@@ -13,13 +13,11 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 #
-BOARD_BUILD_GKI := false
+include device/rockchip/rk356x/BoardConfig.mk
+BOARD_BUILD_GKI := true
 BUILD_WITH_GO_OPT := true
-PRODUCT_UBOOT_CONFIG := rk3568_defconfig rk3566.config
+PRODUCT_UBOOT_CONFIG += rk3566.config
 PRODUCT_KERNEL_DTS := rk3566-rk817-tablet
 CAMERA_SUPPORT_AUTOFOCUS := true
 
-BOARD_USES_AB_IMAGE := false
-BOARD_ROCKCHIP_VIRTUAL_AB_ENABLE := false
-include device/rockchip/rk356x/BoardConfig.mk
 

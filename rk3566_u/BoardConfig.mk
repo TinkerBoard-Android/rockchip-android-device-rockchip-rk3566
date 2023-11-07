@@ -13,12 +13,12 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 #
+include device/rockchip/rk356x/BoardConfig.mk
 BUILD_WITH_GO_OPT := false
 
 BOARD_BUILD_GKI := false
-PRODUCT_UBOOT_CONFIG := rk3568_defconfig rk3566.config
+PRODUCT_UBOOT_CONFIG += rk3566.config
 PRODUCT_KERNEL_DTS := rk3566-evb2-lp4x-v10
 BOARD_GSENSOR_MXC6655XA_SUPPORT := true
 BOARD_CAMERA_SUPPORT_EXT := true
 BOARD_HS_ETHERNET := true
-include device/rockchip/rk356x/BoardConfig.mk
