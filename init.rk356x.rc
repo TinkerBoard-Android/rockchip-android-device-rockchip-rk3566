@@ -55,3 +55,5 @@ on property:cts_gts.status=true
 on early-init
     write /sys/devices/system/cpu/cpufreq/policy0/scaling_governor performance
     write /sys/class/devfreq/dmc/governor performance
+    chown system system /sys/power/mem_sleep
+    chmod 0660 /sys/power/mem_sleep
