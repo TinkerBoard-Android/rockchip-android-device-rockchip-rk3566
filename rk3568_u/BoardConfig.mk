@@ -13,10 +13,18 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 #
+include device/rockchip/rk356x/BoardConfig.mk
 BUILD_WITH_GO_OPT := false
 BOARD_BUILD_GKI := true
 PRODUCT_KERNEL_DTS := rk3568-evb1-ddr4-v10
 BOARD_GSENSOR_MXC6655XA_SUPPORT := true
 BOARD_CAMERA_SUPPORT_EXT := true
 BOARD_HS_ETHERNET := true
-include device/rockchip/rk356x/BoardConfig.mk
+
+#64-bit onlye
+DEVICE_IS_64BIT_ONLY := true
+TARGET_2ND_ARCH :=
+TARGET_2ND_ARCH_VARIANT :=
+TARGET_2ND_CPU_ABI :=
+TARGET_2ND_CPU_ABI2 :=
+TARGET_2ND_CPU_VARIANT :=
