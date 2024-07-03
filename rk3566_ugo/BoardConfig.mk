@@ -16,6 +16,9 @@
 include device/rockchip/rk356x/BoardConfig.mk
 BOARD_BUILD_GKI := true
 BUILD_WITH_GO_OPT := true
+
+TARGET_BOARD_CPU := RK3566
+
 PRODUCT_UBOOT_CONFIG += rk3566.config
 PRODUCT_KERNEL_DTS := rk3566-rk817-tablet
 CAMERA_SUPPORT_AUTOFOCUS := true

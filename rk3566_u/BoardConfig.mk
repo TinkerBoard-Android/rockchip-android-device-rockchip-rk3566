@@ -16,6 +16,8 @@
 include device/rockchip/rk356x/BoardConfig.mk
 BUILD_WITH_GO_OPT := false
 
+TARGET_BOARD_CPU := RK3566
+
 BOARD_BUILD_GKI := true
 PRODUCT_UBOOT_CONFIG += rk3566.config
 PRODUCT_KERNEL_DTS := rk3566-evb2-lp4x-v10

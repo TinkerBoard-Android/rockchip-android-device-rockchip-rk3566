@@ -2,8 +2,6 @@
 # Copyright (c) 2020 Rockchip Electronics Co., Ltd
 #
 
-# Set system properties identifying the chipset
-PRODUCT_VENDOR_PROPERTIES += ro.soc.model=RK3566
 # GPU Profiling
 PRODUCT_VENDOR_PROPERTIES += graphics.gpu.profiler.support=true
 
