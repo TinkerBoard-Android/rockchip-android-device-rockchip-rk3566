@@ -18,7 +18,6 @@ genfscon sysfs /devices/platform/fe310000.sdhci/mmc_host/mmc2   u:object_r:sysfs
 genfscon sysfs /devices/platform/fe6e0030.pwm/wakeup    u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/fe8a0000.usb2-phy/extcon       u:object_r:sysfs_extcon:s0
 genfscon sysfs /devices/platform/fe8b0000.usb2-phy/extcon       u:object_r:sysfs_extcon:s0
-genfscon sysfs /devices/platform/rk809-sound/extcon     u:object_r:sysfs_extcon:s0
 genfscon sysfs /devices/platform/usbdrd/fcc00000.dwc3/wakeup    u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/fdd40000.i2c/i2c-0/0-0020/rk817-battery/power_supply/battery   u:object_r:sysfs_batteryinfo:s0
 genfscon sysfs /devices/platform/fdd40000.i2c/i2c-0/0-0020/rk817-battery/power_supply/battery/wakeup6   u:object_r:sysfs_wakeup:s0
@@ -27,7 +26,6 @@ genfscon sysfs /devices/platform/fdd40000.i2c/i2c-0/0-0020/rk817-charger/power_s
 genfscon sysfs /devices/platform/fdd40000.i2c/i2c-0/0-0020/rk817-charger/power_supply/ac/wakeup8        u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/fdd40000.i2c/i2c-0/0-0020/rk817-charger/power_supply/usb       u:object_r:sysfs_batteryinfo:s0
 genfscon sysfs /devices/platform/fdd40000.i2c/i2c-0/0-0020/rk817-charger/power_supply/usb/wakeup7       u:object_r:sysfs_wakeup:s0
-genfscon sysfs /devices/platform/rk817-sound/extcon     u:object_r:sysfs_extcon:s0
 genfscon sysfs /devices/platform/fe010000.ethernet/net                                             u:object_r:sysfs_net:s0
 genfscon sysfs /devices/platform/fe2a0000.ethernet/net                                             u:object_r:sysfs_net:s0
 genfscon sysfs /devices/platform/usbdrd/fcc00000.dwc3/xhci-hcd.6.auto/usb7/7-1/7-1:1.0/net          u:object_r:sysfs_net:s0
