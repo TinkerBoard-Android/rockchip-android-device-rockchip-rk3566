@@ -40,4 +40,10 @@ genfscon sysfs /devices/platform/usbdrd/fcc00000.dwc3/xhci-hcd.9.auto/usb1/1-1/1
 genfscon sysfs /devices/platform/usbdrd/fcc00000.dwc3/xhci-hcd.10.auto/usb1/1-1/1-1:1.0/net         u:object_r:sysfs_net:s0
 genfscon sysfs /devices/platform/11040000.efuse/rockchip-efuse0/nvmem                               u:object_r:sysfs_hdmi:s0
 genfscon sysfs /devices/platform/ffb00000.efuse/rockchip-efuse0/nvmem                               u:object_r:sysfs_hdmi:s0
-
+genfscon sysfs /devices/platform/fd800000.usb            u:object_r:sysfs_net:s0
+genfscon sysfs /devices/platform/fd000000.usb            u:object_r:sysfs_net:s0
+genfscon sysfs /devices/platform/fd840000.usb            u:object_r:sysfs_net:s0
+genfscon sysfs /devices/platform/fd8c0000.usb            u:object_r:sysfs_net:s0
+genfscon sysfs /devices/platform/fd880000.usb            u:object_r:sysfs_net:s0
+genfscon sysfs /devices/platform/fcc00000.usb            u:object_r:sysfs_net:s0
+genfscon sysfs /devices/platform/usbhost                 u:object_r:sysfs_net:s0
