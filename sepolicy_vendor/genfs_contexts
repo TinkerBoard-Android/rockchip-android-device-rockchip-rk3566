@@ -47,3 +47,4 @@ genfscon sysfs /devices/platform/fd8c0000.usb            u:object_r:sysfs_net:s0
 genfscon sysfs /devices/platform/fd880000.usb            u:object_r:sysfs_net:s0
 genfscon sysfs /devices/platform/fcc00000.usb            u:object_r:sysfs_net:s0
 genfscon sysfs /devices/platform/usbhost                 u:object_r:sysfs_net:s0
+genfscon sysfs /devices/platform/fe0a0000.hdmi/uevent   u:object_r:sysfs_extcon:s0
