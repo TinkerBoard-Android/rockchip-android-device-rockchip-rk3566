@@ -58,7 +58,7 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/public.libraries.txt:vendor/etc/public.libraries.txt
 
 #skip PrimeCache on boot.Can improve the boot speed
-PRODUCT_PROPERTY_OVERRIDES += \
+PRODUCT_SYSTEM_PROPERTIES += \
         service.sf.prime_shader_cache=0
 #       debug.renderengine.backend=gles
 
