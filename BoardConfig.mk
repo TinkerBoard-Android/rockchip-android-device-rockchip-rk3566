@@ -32,7 +32,6 @@ endif
 PRODUCT_UBOOT_CONFIG ?= rk3568_defconfig
 PRODUCT_KERNEL_ARCH ?= arm64
 PRODUCT_KERNEL_DTS ?= rk3568-evb1-ddr4-v10
-PRODUCT_KERNEL_CONFIG += rk356x.config
 
 # Use otg
 ROCKCHIP_USB_OTG := true
