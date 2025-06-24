@@ -48,3 +48,19 @@ genfscon sysfs /devices/platform/fd880000.usb            u:object_r:sysfs_net:s0
 genfscon sysfs /devices/platform/fcc00000.usb            u:object_r:sysfs_net:s0
 genfscon sysfs /devices/platform/usbhost                 u:object_r:sysfs_net:s0
 genfscon sysfs /devices/platform/fe0a0000.hdmi/uevent   u:object_r:sysfs_extcon:s0
+
+genfscon sysfs /devices/platform/fdd40000.i2c/i2c-0/0-0020/rk817-battery/power_supply/battery/wakeup1   u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/fdd40000.i2c/i2c-0/0-0020/rk817-charger/power_supply/ac/wakeup4        u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/fdd40000.i2c/i2c-0/0-0020/rk817-charger/power_supply/usb/wakeup3       u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/fe2b0000.dwmmc/mmc_host/mmc0   u:object_r:sysfs_mmc:s0
+genfscon sysfs /devices/platform/fe2c0000.dwmmc/mmc_host/mmc1   u:object_r:sysfs_mmc:s0
+
+genfscon sysfs /devices/platform/fe8a0000.usb2-phy/uevent       u:object_r:sysfs_extcon:s0
+genfscon sysfs /devices/platform/fe8b0000.usb2-phy/uevent       u:object_r:sysfs_extcon:s0
+genfscon sysfs /devices/platform/usbdrd/fcc00000.usb/gadget.0/net/rndis0        u:object_r:sysfs_net:s0
+
+genfscon sysfs /devices/platform/fe000000.dwmmc/mmc_host/mmc3   u:object_r:sysfs_mmc:s0
+genfscon sysfs /devices/platform/fe000000.dwmmc/mmc_host/mmc3/mmc3:0001/mmc3:0001:2/net/wlan0   u:object_r:sysfs_net:s0
+genfscon sysfs /devices/platform/fe000000.dwmmc/mmc_host/mmc3/mmc3:0001/mmc3:0001:2/wakeup      u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/fe0c0000.edp/extcon    u:object_r:sysfs_extcon:s0
+genfscon sysfs /devices/platform/fe0c0000.edp/uevent    u:object_r:sysfs_extcon:s0
