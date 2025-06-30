@@ -64,3 +64,7 @@ genfscon sysfs /devices/platform/fe000000.dwmmc/mmc_host/mmc3/mmc3:0001/mmc3:000
 genfscon sysfs /devices/platform/fe000000.dwmmc/mmc_host/mmc3/mmc3:0001/mmc3:0001:2/wakeup      u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/fe0c0000.edp/extcon    u:object_r:sysfs_extcon:s0
 genfscon sysfs /devices/platform/fe0c0000.edp/uevent    u:object_r:sysfs_extcon:s0
+genfscon sysfs /devices/platform/fde60000.gpu/private_gpu_mem   u:object_r:sysfs_gpu:s0
+genfscon sysfs /devices/platform/fde60000.gpu/total_gpu_mem     u:object_r:sysfs_gpu:s0
+genfscon sysfs /devices/platform/fde60000.gpu/gpuinfo           u:object_r:sysfs_gpu:s0
+genfscon sysfs /devices/platform/fde60000.gpu/kprcs             u:object_r:sysfs_gpu:s0
